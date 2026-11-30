@@ -1,4 +1,4 @@
-# Computing 2: Chapter Mock Tests
+# Computing 2: Midterm Mock Tests
 
 Each PDF is a self-contained, exam-style chapter test. The question section comes first, followed by a quick answer key and complete worked solutions at the back.
 
@@ -10,6 +10,13 @@ Each PDF is a self-contained, exam-style chapter test. The question section come
 | 4 | CUDA indexing, synchronization, coalescing, and Unified Memory | 55 min | `chapter_04_cuda_indexing_coalescing_and_synchronization_mock_test.pdf` |
 | 5 | Tiling, matrix multiplication, shared memory, bank conflicts, and occupancy | 55 min | `chapter_05_tiling_matrix_multiplication_and_occupancy_mock_test.pdf` |
 | 6 | OpenMP, MPI collectives, task dependencies, and hybrid programming | 55 min | `chapter_06_openmp_mpi_and_hybrid_programming_mock_test.pdf` |
+
+## Other practice sets
+
+| Set | Coverage | Suggested time | File |
+|---|---|---:|---|
+| Pre-tiling mock exams (3 sets) | Everything before tiling: Amdahl/Gustafson/Roofline, decomposition and collectives, CPU parallelism, coherence/consistency, false sharing, GPU hierarchy and SIMT, CUDA indexing, coalescing, memory spaces, barriers, atomics, OpenMP, MPI. Excludes tiling and occupancy calculations. | 60 min each | `pre_tiling_mock_exams_3sets_en.pdf` |
+| Practice midterm worked solutions | Answer key for the course practice midterm (`../lecture-notes/Computing2_practice_midterm_Fall_2026 (1).pdf`) with calculations, lane-level index traces, and code fixes | n/a | `practice_midterm_worked_solutions_en.pdf` |
 
 ## Recommended use
 
