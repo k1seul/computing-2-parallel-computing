@@ -13,4 +13,6 @@ Each exam folder has the same layout:
 - `tasks/`: task/problem files
 - `tests/`: mock tests and worked solutions
 
-`midterm/cuda-practice/` holds auto-checked CUDA exercises with solutions and study docs. Run `cd midterm/cuda-practice && ./check.sh`.
+Each exam folder also has a `cuda-practice/` folder with auto-checked CUDA exercises, solutions and study docs:
+- [midterm/cuda-practice/](midterm/cuda-practice/README.md): indexing → tiled matmul → reduction → bug hunt. Run `cd midterm/cuda-practice && ./check.sh`.
+- [final/cuda-practice/](final/cuda-practice/README.md): warps, streams, occupancy, convolution/stencil, reduction, scan, SpMV, multi-GPU. Run `cd final/cuda-practice && ./check.sh`.

@@ -16,8 +16,14 @@ Final exam lecture notes, study guides, practice tests, and solution sets are or
 | Multi-GPU Programming | [PDF](<lecture-notes/Multi-GPU Programming.pdf>) |
 | Triton Tutorial | [PDF](lecture-notes/Triton_Tutorial.pdf) |
 
-## Related practice
-Some midterm CUDA exercises already cover final-range patterns:
+## Study guide
+- [Parallel Computing Final Exam Study Guide (English)](study-guides/parallel_computing_final_exam_study_guide_en.pdf)
+
+## CUDA programming practice
+- [cuda-practice/](cuda-practice/README.md): 17 auto-checked CUDA exercises, one or more per lecture (warps and divergence, streams, warp primitives, coalescing, occupancy, unified memory, convolution, stencil, reduction, scan, SpMV, multi-GPU, bug hunt). Each stub is heavily scaffolded, with 3-level hints, exam-style questions and reference solutions. Run `cd cuda-practice && ./check.sh`.
+- [cuda-practice/docs/cheatsheet.md](cuda-practice/docs/cheatsheet.md): final-range formulas and APIs, lecture by lecture.
+
+Some midterm CUDA exercises cover the basics these build on:
 - [ex05_stencil_shared](../midterm/cuda-practice/exercises/ex05_stencil_shared/README.md): convolution/stencil with shared memory
 - [ex09_reduction](../midterm/cuda-practice/exercises/ex09_reduction/README.md): parallel reduction and control divergence
 
@@ -26,3 +32,4 @@ Some midterm CUDA exercises already cover final-range patterns:
 - `study-guides/`: consolidated study guides and cheat sheets
 - `tasks/`: task/problem files
 - `tests/`: mock tests and solutions
+- `cuda-practice/`: CUDA exercises, checker, solutions, and docs
