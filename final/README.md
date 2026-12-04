@@ -19,6 +19,11 @@ Final exam lecture notes, study guides, practice tests, and solution sets are or
 ## Study guide
 - [Parallel Computing Final Exam Study Guide (English)](study-guides/parallel_computing_final_exam_study_guide_en.pdf)
 
+## Practice tests
+- [Final-scope True/False and multiple-choice questions](tests/final_scope_tf_mcq_practice_questions_en.pdf): 60 English questions covering the lectures through Parallel Patterns: Reduction
+- [Separate answer key and explanations](tests/final_scope_tf_mcq_answer_key_en.pdf)
+- [Practice-test folder](tests/README.md): scope and searchable Markdown versions
+
 ## CUDA programming practice
 - [cuda-practice/](cuda-practice/README.md): 17 auto-checked CUDA exercises, one or more per lecture (warps and divergence, streams, warp primitives, coalescing, occupancy, unified memory, convolution, stencil, reduction, scan, SpMV, multi-GPU, bug hunt). Each stub is heavily scaffolded, with 3-level hints, exam-style questions and reference solutions. Run `cd cuda-practice && ./check.sh`.
 - [cuda-practice/docs/cheatsheet.md](cuda-practice/docs/cheatsheet.md): final-range formulas and APIs, lecture by lecture.
