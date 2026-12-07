@@ -1,21 +1,28 @@
-# Final-Scope True/False and Multiple-Choice Practice
+# Final Exam Practice Materials
 
-English practice material covering the following lecture decks:
+English practice material for the Computing 2 parallel-computing final.
 
-- Memory and Data Locality 2
-- Thread Execution Efficiency 1
-- Thread Execution Efficiency 2
-- Performance Considerations
-- Parallel Patterns: Reduction
+## Practice Final Exam - Fall 2026
 
-## PDF files
+- [Original question paper](practice_final_exam_fall_2026_original.pdf)
+- [Detailed answer key](practice_final_exam_fall_2026_answer_key_en.pdf)
 
-- [Question booklet](final_scope_tf_mcq_practice_questions_en.pdf): 24 True/False questions and 36 multiple-choice questions
-- [Separate answer key and explanations](final_scope_tf_mcq_answer_key_en.pdf): quick answer table, worked calculations, explanations, and lecture anchors
+The answer key includes worked calculations, reduction-kernel reasoning, Brent-Kung scan stages, and sparse-format storage analysis.
 
-## Searchable source files
+## Practice Final Exam 2 - Complementary Topics
 
-- [Question booklet source](final_scope_tf_mcq_practice_questions_en.md)
-- [Answer key source](final_scope_tf_mcq_answer_key_en.md)
+- [Question booklet](computing2_practice_final_exam_2_questions_en.pdf): 8 exam-style questions, 100 points
+- [Separate detailed answer key](computing2_practice_final_exam_2_answer_key_en.pdf)
+- [Searchable question source](computing2_practice_final_exam_2_questions_en.md)
+- [Searchable answer source](computing2_practice_final_exam_2_answer_key_en.md)
 
-The question booklet intentionally contains no answers. Numerical and code-analysis questions cover Roofline bounds, Unified Memory, warp formation and divergence, streams, warp collectives, atomics, memory coalescing, shared-memory bank conflicts, H100 occupancy, thread coarsening, and parallel reduction.
+This set emphasizes topics that receive less depth in the supplied practice final: H100 occupancy, coarsening, shared-memory bank conflicts and XOR swizzling, Unified Memory prefetching, multi-GPU halo exchange, tiled-stencil operational intensity, CSR/JDS/COO behavior, and Triton program reasoning.
+
+## True/False and Multiple-Choice Bank
+
+- [Question booklet](final_scope_tf_mcq_practice_questions_en.pdf): 24 True/False and 36 multiple-choice questions
+- [Separate answer key and explanations](final_scope_tf_mcq_answer_key_en.pdf)
+- [Searchable question source](final_scope_tf_mcq_practice_questions_en.md)
+- [Searchable answer source](final_scope_tf_mcq_answer_key_en.md)
+
+The three resources are complementary: use the original practice final to learn the instructor's format, Practice Final Exam 2 for worked derivations and code reasoning across the remaining scope, and the T/F-MCQ bank for broad recall practice.
